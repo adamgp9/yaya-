@@ -166,14 +166,14 @@ const images=[
 "poto 5.jpeg","poto 6.jpeg","poto 7.jpeg","poto 8.jpeg"
 ];
 let bgIndex=0;
+let bgIndex=0;
 function changeBackground(){
-  document.body.classList.add("fade-bg");
   document.body.style.backgroundImage=`url('${images[bgIndex]}')`;
   bgIndex=(bgIndex+1)%images.length;
-  setTimeout(()=>{
-    document.body.classList.remove("fade-bg");
-  },2000);
 }
+setInterval(changeBackground,6000);
+changeBackground();
+
 
 // Sparkles
 for(let i=0;i<35;i++){
